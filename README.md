@@ -1,5 +1,4 @@
-# 💫 About Me:
-- Git & GitHub<br>- Backend Development (FastAPI + PostgreSQL)<br>- Data Structures & Algorithms<br>- AI Engineering (LLMs, RAG, Vector Databases)<br>
+
 
 
 # 💻 Tech Stack:
